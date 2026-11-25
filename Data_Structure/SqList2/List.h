@@ -1,9 +1,15 @@
 #pragma once
 
-#include<stdio.h>
-#include<stdlib.h>
-#include<stdbool.h>
-#include<assert.h>
+//C头文件
+//#include<stdio.h>
+//#include<stdlib.h>
+//#include<stdbool.h>
+//#include<assert.h>
+
+//C++头文件
+#include <cstdio>
+#include <cstdlib>
+#include <cassert>
 
 typedef int LDataType;
 
@@ -60,3 +66,7 @@ LDataType ListPopBack(LNode* L);
 
 // 销毁链表
 void ListDestroy(LNode* L);
+
+//#ifdef __cplusplus
+//}
+//#endif

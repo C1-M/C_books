@@ -1,4 +1,6 @@
 #define _CRT_SECURE_NO_WARNINGS
+
+
 struct ListNode *getIntersectionNode (struct ListNode* headA, struct ListNode* headB)
 {
 	struct ListNode *curA = headA, * curB = headB;

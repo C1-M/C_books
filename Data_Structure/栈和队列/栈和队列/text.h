@@ -1,4 +1,8 @@
 #pragma once
+#include<stdio.h>
+#include<stdlib.h>
+#include<assert.h>
+#include<stdbool.h>
 
 // 静态栈结构定义
 //#define MAX_SIZE 10
